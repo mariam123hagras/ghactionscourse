@@ -12,3 +12,9 @@ jobs:
       - name: print a welcome message
         run: echo "Welcome to our first Github Actions Workflow!"
        
+      - name: checkout repository
+        uses: actions/checkout@v6.1.0
+
+      - name: list repository files
+        run: ls -la
+        
